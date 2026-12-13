@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ModCraft — Моды для Minecraft</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ===== ШАПКА ===== -->
+<header class="header">
+  <div class="header-inner">
+    <a href="index.html" class="logo">
+      <div class="logo-icon">M</div>
+      <span class="logo-text">ModCraft</span>
+    </a>
+
+    <nav class="nav">
+      <a href="#" class="nav-link active">Моды</a>
+      <a href="#" class="nav-link">Ресурспаки</a>
+      <a href="#" class="nav-link">Шейдеры</a>
+      <a href="#" class="nav-link">Датапаки</a>
+    </nav>
+
+    <div class="header-search">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/>
+      </svg>
+      <input type="text" placeholder="Поиск проектов..." id="globalSearch">
+    </div>
+
+    <div class="header-actions">
+      <button class="icon-btn" title="Уведомления">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/>
+          <path d="M13.73 21a2 2 0 0 1-3.46 0"/>
+        </svg>
+      </button>
+      <button class="btn btn-primary">Войти</button>
+    </div>
+  </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero">
+  <div class="hero-glow"></div>
+  <div class="hero-content">
+    <h1 class="hero-title">Моды для <span class="gradient-text">Minecraft</span></h1>
+    <p class="hero-subtitle">Открой для себя тысячи модов, ресурспаков и шейдеров. Установка в один клик.</p>
+
+    <div class="hero-search">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/>
+      </svg>
+      <input type="text" placeholder="Найти мод, ресурспак или шейдер..." id="heroSearch">
+      <button class="btn btn-primary">Найти</button>
+    </div>
+
+    <div class="hero-stats">
+      <div class="stat"><span class="stat-num">12 400+</span><span class="stat-label">Модов</span></div>
+      <div class="stat"><span class="stat-num">3 200+</span><span class="stat-label">Ресурспаков</span></div>
+      <div class="stat"><span class="stat-num">890+</span><span class="stat-label">Шейдеров</span></div>
+      <div class="stat"><span class="stat-num">1.2M</span><span class="stat-label">Пользователей</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ФИЛЬТРЫ ===== -->
+<section class="filters-section">
+  <div class="container">
+    <div class="filters-bar">
+      <div class="filter-group">
+        <button class="filter-chip active">Все</button>
+        <button class="filter-chip">Fabric</button>
+        <button class="filter-chip">Forge</button>
+        <button class="filter-chip">NeoForge</button>
+        <button class="filter-chip">Quilt</button>
+      </div>
+      <div class="filter-group">
+        <select class="filter-select">
+          <option>Версия MC</option>
+          <option>1.21</option>
+          <option>1.20.6</option>
+          <option>1.20.4</option>
+          <option>1.20.1</option>
+          <option>1.19.4</option>
+        </select>
+        <select class="filter-select">
+          <option>Сортировка</option>
+          <option>По популярности</option>
+          <option>По загрузкам</option>
+          <option>По дате</option>
+          <option>По рейтингу</option>
+        </select>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== КАТАЛОГ ===== -->
+<section class="catalog">
+  <div class="container">
+    <h2 class="section-title">Популярные моды</h2>
+
+    <div class="mod-grid" id="modGrid">
+
+      <!-- Карточка 1 -->
+      <a href="mod.html" class="mod-card">
+        <div class="mod-card-banner" style="--banner: linear-gradient(135deg,#4E9CFF,#1CD96A);">
+          <div class="mod-icon">🧵</div>
+          <span class="mod-badge">API</span>
+        </div>
+        <div class="mod-card-body">
+          <h3 class="mod-title">Fabric API</h3>
+          <p class="mod-desc">Легковесный API для модов Fabric. Основа для большинства современных модов.</p>
+          <div class="mod-meta">
+            <span class="meta-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              45.2M
+            </span>
+            <span class="meta-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              4.9
+            </span>
+            <span class="meta-item tag">Fabric</span>
+          </div>
+        </div>
+      </a>
+
+      <!-- Карточка 2 -->
+      <a href="mod.html" class="mod-card">
+        <div class="mod-card-banner" style="--banner: linear-gradient(135deg,#fb923c,#f87171);">
+          <div class="mod-icon">🔧</div>
+          <span class="mod-badge">Мод</span>
+        </div>
+        <div class="mod-card-body">
+          <h3 class="mod-title">Sodium</h3>
+          <p class="mod-desc">Мощная оптимизация рендеринга. Значительно повышает FPS в Minecraft.</p>
+          <div class="mod-meta">
+            <span class="meta-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              38.7M
+            </span>
+            <span class="meta-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              4.8
+            </span>
+            <span class="meta-item tag">Fabric</span>
+          </div>
+        </div>
+      </a>
+
+      <!-- Карточка 3 -->
+      <a href="mod.html" class="mod-card">
+        <div class="mod-card-banner" style="--banner: linear-gradient(135deg,#c084fc,#a855f7);">
+          <div class="mod-icon">⚙️</div>
+          <span class="mod-badge">Мод</span>
+        </div>
+        <div class="mod-card-body">
+          <h3 class="mod-title">Create</h3>
+          <p class="mod-desc">Индустриальные механизмы и кинетическая энергия. Стройте фабрики и автоматизацию.</p>
+          <div class="mod-meta">
+            <span class="meta-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              28.1M
+            </span>
+            <span class="meta-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              4.9
+            </span>
+            <span class="meta-item tag">Forge</span>
+          </div>
+        </div>
+      </a>
+
+      <!-- Карточка 4 -->
+      <a href="mod.html" class="mod-card">
+        <div class="mod-card-banner" style="--banner: linear-gradient(135deg,#1CD96A,#17B257);">
+          <div class="mod-icon">🌿</div>
+          <span class="mod-badge">Мод</span>
+        </div>
+        <div class="mod-card-body">
+          <h3 class="mod-title">Iris Shaders</h3>
+          <p class="mod-desc">Современные шейдеры с поддержкой PBR. Совместим с Sodium и Optifine.</p>
+          <div class="mod-meta">
+            <span class="meta-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              19.5M
+            </span>
+            <span class="meta-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              4.7
+            </span>
+            <span class="meta-item tag">Fabric</span>
+          </div>
+        </div>
+      </a>
+
+      <!-- Карточка 5 -->
+      <a href="mod.html" class="mod-card">
+        <div class="mod-card-banner" style="--banner: linear-gradient(135deg,#f87171,#ef4444);">
+          <div class="mod-icon">⚔️</div>
+          <span class="mod-badge">Мод</span>
+        </div>
+        <div class="mod-card-body">
+          <h3 class="mod-title">JEI</h3>
+          <p class="mod-desc">Just Enough Items — просмотр всех рецептов крафта прямо в инвентаре.</p>
+          <div class="mod-meta">
+            <span class="meta-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              41.3M
+            </span>
+            <span class="meta-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              4.8
+            </span>
+            <span class="meta-item tag">Forge</span>
+          </div>
+        </div>
+      </a>
+
+      <!-- Карточка 6 -->
+      <a href="mod.html" class="mod-card">
+        <div class="mod-card-banner" style="--banner: linear-gradient(135deg,#4E9CFF,#c084fc);">
+          <div class="mod-icon">🗺️</div>
+          <span class="mod-badge">Мод</span>
+        </div>
+        <div class="mod-card-body">
+          <h3 class="mod-title">Xaero's Minimap</h3>
+          <p class="mod-desc">Миникарта с путевыми точками, координатами и обзором местности.</p>
+          <div class="mod-meta">
+            <span class="meta-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              22.8M
+            </span>
+            <span class="meta-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              4.9
+            </span>
+            <span class="meta-item tag">Forge</span>
+          </div>
+        </div>
+      </a>
+
+      <!-- Карточка 7 -->
+      <a href="mod.html" class="mod-card">
+        <div class="mod-card-banner" style="--banner: linear-gradient(135deg,#fb923c,#f97316);">
+          <div class="mod-icon">🔌</div>
+          <span class="mod-badge">Мод</span>
+        </div>
+        <div class="mod-card-body">
+          <h3 class="mod-title">Mod Menu</h3>
+          <p class="mod-desc">Удобное меню управления модами с настройками прямо в игре.</p>
+          <div class="mod-meta">
+            <span class="meta-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              31.6M
+            </span>
+            <span class="meta-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              4.8
+            </span>
+            <span class="meta-item tag">Fabric</span>
+          </div>
+        </div>
+      </a>
+
+      <!-- Карточка 8 -->
+      <a href="mod.html" class="mod-card">
+        <div class="mod-card-banner" style="--banner: linear-gradient(135deg,#1CD96A,#4E9CFF);">
+          <div class="mod-icon">🏗️</div>
+          <span class="mod-badge">Мод</span>
+        </div>
+        <div class="mod-card-body">
+          <h3 class="mod-title">Lithium</h3>
+          <p class="mod-desc">Оптимизация игровой логики без изменения геймплея. Больше FPS, меньше лагов.</p>
+          <div class="mod-meta">
+            <span class="meta-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              16.4M
+            </span>
+            <span class="meta-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              4.7
+            </span>
+            <span class="meta-item tag">Fabric</span>
+          </div>
+        </div>
+      </a>
+
+    </div>
+
+    <div class="load-more">
+      <button class="btn btn-outline">Загрузить ещё</button>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CTA ===== -->
+<section class="cta-section">
+  <div class="container">
+    <div class="cta-card">
+      <div class="cta-glow"></div>
+      <h2>Готовы создать свой мод?</h2>
+      <p>Присоединяйтесь к сообществу ModCraft и публикуйте свои проекты.</p>
+      <button class="btn btn-primary btn-lg">Начать создавать</button>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ФУТЕР ===== -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">
+          <div class="logo-icon">M</div>
+          <span class="logo-text">ModCraft</span>
+        </a>
+        <p>Платформа для модов Minecraft. Открытая, бесплатная, для всех.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Проекты</h4>
+        <a href="#">Моды</a>
+        <a href="#">Ресурспаки</a>
+        <a href="#">Шейдеры</a>
+        <a href="#">Датапаки</a>
+      </div>
+      <div class="footer-col">
+        <h4>Сообщество</h4>
+        <a href="#">Discord</a>
+        <a href="#">GitHub</a>
+        <a href="#">Форум</a>
+        <a href="#">Блог</a>
+      </div>
+      <div class="footer-col">
+        <h4>Поддержка</h4>
+        <a href="#">Документация</a>
+        <a href="#">API</a>
+        <a href="#">Правила</a>
+        <a href="#">Контакты</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 ModCraft. Все права защищены.</span>
+      <div class="footer-links">
+        <a href="#">Конфиденциальность</a>
+        <a href="#">Условия</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/app.js"></script>
+</body>
+</html>

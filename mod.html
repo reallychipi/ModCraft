@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fabric API — ModCraft</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="header-inner">
+    <a href="index.html" class="logo">
+      <div class="logo-icon">M</div>
+      <span class="logo-text">ModCraft</span>
+    </a>
+    <nav class="nav">
+      <a href="#" class="nav-link active">Моды</a>
+      <a href="#" class="nav-link">Ресурспаки</a>
+      <a href="#" class="nav-link">Шейдеры</a>
+      <a href="#" class="nav-link">Датапаки</a>
+    </nav>
+    <div class="header-search">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+      <input type="text" placeholder="Поиск проектов...">
+    </div>
+    <div class="header-actions">
+      <button class="btn btn-primary">Войти</button>
+    </div>
+  </div>
+</header>
+
+<!-- ===== ХЛЕБНЫЕ КРОШКИ ===== -->
+<div class="breadcrumbs">
+  <div class="container">
+    <a href="index.html">Главная</a>
+    <span>/</span>
+    <a href="#">Моды</a>
+    <span>/</span>
+    <span class="current">Fabric API</span>
+  </div>
+</div>
+
+<!-- ===== СТРАНИЦА МОДА ===== -->
+<section class="mod-page">
+  <div class="container">
+    <div class="mod-page-layout">
+
+      <!-- Основной контент -->
+      <main class="mod-main">
+        <div class="mod-hero">
+          <div class="mod-hero-icon" style="background: linear-gradient(135deg,#4E9CFF,#1CD96A);">🧵</div>
+          <div class="mod-hero-info">
+            <div class="mod-hero-tags">
+              <span class="badge badge-blue">API</span>
+              <span class="badge">Fabric</span>
+            </div>
+            <h1>Fabric API</h1>
+            <p class="mod-hero-desc">Легковесный и гибкий API для модов Fabric. Основа для большинства современных модификаций Minecraft.</p>
+            <div class="mod-hero-stats">
+              <span>⬇ 45.2M загрузок</span>
+              <span>⭐ 4.9 (12.3k)</span>
+              <span>🔄 Обновлён 2 дня назад</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="tabs">
+          <button class="tab active" data-tab="desc">Описание</button>
+          <button class="tab" data-tab="versions">Версии</button>
+          <button class="tab" data-tab="gallery">Галерея</button>
+        </div>
+
+        <div class="tab-content active" id="tab-desc">
+          <div class="prose">
+            <h2>О моде</h2>
+            <p>Fabric API — это набор хуков и утилит, которые позволяют модам Fabric взаимодействовать с игрой без прямого редактирования кода Minecraft. Он обеспечивает совместимость между модами и упрощает разработку.</p>
+
+            <h3>Возможности</h3>
+            <ul>
+              <li>Регистрация блоков, предметов и сущностей</li>
+              <li>События жизненного цикла (вход в мир, тик, рендер)</li>
+              <li>Сетевая синхронизация</li>
+              <li>Поддержка ресурспаков и датапаков</li>
+              <li>Утилиты для работы с инвентарём и контейнерами</li>
+            </ul>
+
+            <h3>Установка</h3>
+            <ol>
+              <li>Установите Fabric Loader</li>
+              <li>Скачайте Fabric API для вашей версии Minecraft</li>
+              <li>Поместите файл <code>.jar</code> в папку <code>mods</code></li>
+              <li>Запустите игру с профилем Fabric</li>
+            </ol>
+
+            <blockquote>
+              Fabric API не добавляет контент сам по себе — это фундамент, на котором работают другие моды.
+            </blockquote>
+          </div>
+        </div>
+
+        <div class="tab-content" id="tab-versions">
+          <table class="versions-table">
+            <thead>
+              <tr><th>Версия</th><th>Minecraft</th><th>Загрузчик</th><th>Скачать</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>0.115.0</td><td>1.21</td><td>Fabric</td><td><a href="#" class="btn btn-sm">Скачать</a></td></tr>
+              <tr><td>0.110.5</td><td>1.20.6</td><td>Fabric</td><td><a href="#" class="btn btn-sm">Скачать</a></td></tr>
+              <tr><td>0.100.1</td><td>1.20.4</td><td>Fabric</td><td><a href="#" class="btn btn-sm">Скачать</a></td></tr>
+              <tr><td>0.92.0</td><td>1.20.1</td><td>Fabric</td><td><a href="#" class="btn btn-sm">Скачать</a></td></tr>
+              <tr><td>0.87.0</td><td>1.19.4</td><td>Fabric</td><td><a href="#" class="btn btn-sm">Скачать</a></td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="tab-content" id="tab-gallery">
+          <div class="gallery">
+            <div class="gallery-item" style="background: linear-gradient(135deg,#4E9CFF,#1CD96A);">Скриншот 1</div>
+            <div class="gallery-item" style="background: linear-gradient(135deg,#c084fc,#4E9CFF);">Скриншот 2</div>
+            <div class="gallery-item" style="background: linear-gradient(135deg,#fb923c,#f87171);">Скриншот 3</div>
+            <div class="gallery-item" style="background: linear-gradient(135deg,#1CD96A,#17B257);">Скриншот 4</div>
+          </div>
+        </div>
+      </main>
+
+      <!-- Сайдбар -->
+      <aside class="mod-sidebar">
+        <div class="sidebar-card">
+          <button class="btn btn-primary btn-block btn-lg">Скачать</button>
+          <button class="btn btn-outline btn-block">В избранное</button>
+
+          <div class="sidebar-info">
+            <div class="info-row"><span>Загрузок</span><strong>45 234 891</strong></div>
+            <div class="info-row"><span>Рейтинг</span><strong>⭐ 4.9</strong></div>
+            <div class="info-row"><span>Лицензия</span><strong>MIT</strong></div>
+            <div class="info-row"><span>Автор</span><strong>FabricMC</strong></div>
+            <div class="info-row"><span>Обновлён</span><strong>2 дня назад</strong></div>
+          </div>
+        </div>
+
+        <div class="sidebar-card">
+          <h4>Теги</h4>
+          <div class="tags-list">
+            <span class="tag">API</span>
+            <span class="tag">Fabric</span>
+            <span class="tag">Библиотека</span>
+            <span class="tag">Совместимость</span>
+          </div>
+        </div>
+
+        <div class="sidebar-card">
+          <h4>Совместимые версии</h4>
+          <div class="tags-list">
+            <span class="tag">1.21</span>
+            <span class="tag">1.20.6</span>
+            <span class="tag">1.20.4</span>
+            <span class="tag">1.20.1</span>
+            <span class="tag">1.19.4</span>
+          </div>
+        </div>
+      </aside>
+
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-bottom">
+      <span>© 2025 ModCraft. Все права защищены.</span>
+      <div class="footer-links">
+        <a href="#">Конфиденциальность</a>
+        <a href="#">Условия</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/app.js"></script>
+</body>
+</html>
